@@ -1,0 +1,1 @@
+{"version":3,"file":"content-scripts/claude.js","mappings":";;;;;;AAAA,OAAO,CAAC,GAAG,CAAC,mEAAmE,CAAC,CAAC","sources":["webpack://echofeed-extension/./content-scripts/claude.ts"],"sourcesContent":["console.log('EchoFeed: Claude capture initialized - Implementation coming soon');"],"names":[],"sourceRoot":""}

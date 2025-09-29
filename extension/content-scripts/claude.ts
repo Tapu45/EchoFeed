@@ -1,0 +1,1 @@
+console.log('EchoFeed: Claude capture initialized - Implementation coming soon');

@@ -1,0 +1,1 @@
+{"version":3,"file":"content-scripts/gemini.js","mappings":";;;;;;AAAA,OAAO,CAAC,GAAG,CAAC,mEAAmE,CAAC,CAAC","sources":["webpack://echofeed-extension/./content-scripts/gemini.ts"],"sourcesContent":["console.log('EchoFeed: Gemini capture initialized - Implementation coming soon');"],"names":[],"sourceRoot":""}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EchoFeed</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>EchoFeed</h1>
+      <p>Your AI conversation manager</p>
+    </header>
+    
+    <section id="status">
+      <div id="capture-status">Waiting...</div>
+    </section>
+    
+    <section id="recent-conversations">
+      <h2>Recent Conversations</h2>
+      <div id="conversations-list">
+        <div class="loading">Loading conversations...</div>
+      </div>
+    </section>
+    
+    <footer>
+      <button id="view-all">View All Conversations</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
